@@ -3,6 +3,8 @@
 A bright anime open-world game in a single static HTML file. No network, no assets, no build step.
 
 [![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/cxzcxzczc/embervale-open-world/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/cxzcxzczc/embervale-open-world/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
 A star fell over Embervale and scattered 12 shards across the valley. Play as a cute twin-tail heroine in a frilly dress; walk or ride your
 cart between Ember Village, Windmill Hill, the Crystal Shrine, the Harbor of Reeds,
